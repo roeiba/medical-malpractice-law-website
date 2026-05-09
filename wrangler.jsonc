@@ -1,0 +1,12 @@
+/**
+ * Cloudflare Workers (static assets) for Site B — medical malpractice.
+ * Local deploy: npm run build && npx wrangler deploy
+ */
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "medical-malpractice-law-website",
+  "compatibility_date": "2026-05-09",
+  "assets": {
+    "directory": "./build"
+  }
+}
